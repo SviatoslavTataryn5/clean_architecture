@@ -1,6 +1,7 @@
 import 'package:clean_architetion/router.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'core/configs/theme/app_theme.dart';
 import 'features/user/presentation/bloc/user_bloc.dart';
 import 'injection.dart';
 
@@ -15,10 +16,7 @@ class App extends StatelessWidget {
       child: MaterialApp.router(
         routerConfig: router.route,
         title: 'Flutter Demo',
-        theme: ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-          useMaterial3: true,
-        ),
+        theme: AppTheme.lightTheme,
       ),
     );
   }
